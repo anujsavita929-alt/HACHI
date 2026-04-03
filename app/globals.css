@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#080D08] text-[#F5F0E8] font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+  
+  ::selection {
+    @apply bg-[#D4A840] text-black;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #080D08;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #2E4A2E;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4A8C5C;
+  }
+}
+
+@layer components {
+  .hachi-gradient {
+    @apply bg-gradient-to-br from-[#0D150D] to-[#080D08];
+  }
+}
